@@ -13,3 +13,10 @@
 - Index Folder: reboot:/
 - Depth of Index: 19
 - Index Asset Type: Pages
+
+development:/_Site Support/Blocks/File Assets
+
+- Index Type: Folder
+- Index Folder: reboot:/
+- Depth of Index: 7
+- Index Asset Type: Files
