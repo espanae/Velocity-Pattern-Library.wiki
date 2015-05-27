@@ -19,4 +19,5 @@ development:/_Site Support/Blocks/File Assets
 - Index Type: Folder
 - Index Folder: reboot:/
 - Depth of Index: 7
+- Max Rendered Assets: 0 (unlimited)
 - Index Asset Type: Files
