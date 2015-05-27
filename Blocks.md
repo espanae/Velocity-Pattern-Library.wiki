@@ -1,0 +1,15 @@
+/_Site Support/Blocks/Index/reboot
+
+Index Type: Folder
+Index Folder: reboot:/
+Depth of Index: 7
+Index Asset Type: Pages
+
+
+
+/_Site Support/Blocks/Index/sitemap-velocity
+
+Index Type: Folder
+Index Folder: reboot:/
+Depth of Index: 19
+Index Asset Type: Pages
